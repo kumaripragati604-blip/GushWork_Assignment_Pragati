@@ -1,0 +1,34 @@
+/* Hero section ko properly set karne ke liye */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Isse image stretch nahi hogi aur poore background mein dikhegi */
+    z-index: -1;
+}
+
+/* Buttons ko sundar banane ke liye */
+.carousel-controls button {
+    padding: 10px 25px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.carousel-controls button:hover {
+    background: #f0f0f0;
+}
